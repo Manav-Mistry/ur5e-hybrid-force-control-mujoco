@@ -1,0 +1,3 @@
+plots/
+.f_control_mujoco/
+__pycache__/
